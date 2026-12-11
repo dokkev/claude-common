@@ -78,7 +78,7 @@ The order a paper's content is planned in; the same outline works for project pl
 - **A self-evident fact belongs in a subordinate clause**, never its own sentence.
 - **Plain physical wording.** Prefer concrete physical terms over vague metaphors.
 - **No sentence split by a display equation.** Complete the lead-in sentence before the equation (ending with a colon or period) and start a fresh sentence afterward.
-- **One message per paragraph**, stated in its first sentence. Connect sentences explicitly (thus, in contrast, as a result). Minimal parentheses, no semicolons, at most one or two numbers per sentence.
+- **One message per paragraph**, stated in its first sentence. Connect sentences explicitly (thus, in contrast, as a result). Minimal parentheses, no semicolons, at most one or two numbers per sentence. Test: reading only the first sentence of each paragraph should carry the section's argument.
 - **State results with conviction.** Never add conceding filler ("That much is expected", "admittedly", "we do not recommend..."). Answer likely objections with mechanism and evidence, not retreat.
 - **No strong absolutes and no trivial claims.**
 - **Define abbreviations at first use. Use one consistent name per quantity.**
@@ -115,11 +115,15 @@ The order a paper's content is planned in; the same outline works for project pl
 - **Symbols match the text.** Never label a measured quantity with the symbol of a theoretical bound.
 - **Physical meaning first.** No decorative trend lines; show only the statistics that support the claim.
 - **Captions and text do not overlap.** The caption says what the figure shows: panels, encodings, conditions, and how to read them. The text says what it means: the claim and the numbers it needs. A sentence that would fit in both belongs in one of them, never in both; when a caption repeats the text's reading or the text re-describes the panels, cut one. Detail the reader needs to read the figure but that would break the text's flow (setup particulars, conditions, what a marker or color encodes, how a quantity was measured) moves from the text into the caption.
+- **Sample size and spread go in the caption.** The caption states n (trials, seeds, episodes) and what a bar or band shows (standard deviation, 95% interval, min–max). The text keeps only the spread a claim needs.
 - **Tables stay clean.** Title-only caption; self-explanatory row and column labels; interpretation belongs in the citing text.
 
 ## 6. Scientific honesty, revision, and review
 
 - **Transparent modeling, not audit-log prose.** Clearly separate what is derived from first principles, what is fitted (and on which conditions), and what is tested on held-out conditions or hardware. Never present a fitted constant as derived from first principles—simply state the fit set and the held-out test set in one plain sentence. Do **not** use clinical-trial jargon ("pre-registered", "predeclared", "retrodiction", "committed predictions") or narrate abandoned experiments.
+- **Fair comparison.** Give a baseline the same budget, tuning effort and requirements as the proposed method, and say in one sentence what was matched. If showing that the comparison is fair would take explanation after explanation (a can of worms in the body), keep that one sentence in the body and move the details to the appendix or the repository.
+- **Name the reference.** Say whether a result agrees with a physical measurement or with another model. Agreement between two unvalidated models is model agreement, not accuracy.
+- **Every number traces to its source, at a meaningful precision.** Each number in the paper can be traced to committed data and the script that produced it. Report no more significant figures than the measurement's precision and the run-to-run variation support.
 - **A hypothesis shaped by the results is legitimate** and is labelled as such. State each hypothesis with what would refute it, and never present a rule found after the results as fixed before them.
 - **No defensive bloat in revisions.** Answer a reviewer critique by sharpening the claim, strengthening the evidence, or clarifying a figure—never by tacking on pre-emptive caveats. When adding a sentence during revision, cut or tighten an existing one. Strip out leftover defensive sentences from earlier drafts.
 - **Review rounds:** three independent reviewers use the venue's review form verbatim, reading only the compiled PDF. Log scores and recurring critiques per round, and prioritize fixes that strengthen the core contribution over defensive patching.
