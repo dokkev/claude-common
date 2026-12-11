@@ -92,7 +92,6 @@ The order a paper's content is planned in; the same outline works for project pl
   - **Active voice by default.**
   - **The paragraph is the unit.** One point per paragraph, varied sentence length, short enough to take in at a glance.
   - **Write for one smart colleague outside the subfield.**
-- **Engineering register:** Wensing et al., "Proprioceptive Actuator Design in the MIT Cheetah" (T-RO 2017), and Bhatia, Johnson and Mason, "Direct Drive Hands" (RSS 2019). In both, a physical requirement motivates a design principle, a first-principles metric makes it measurable, simple models explain the trade-off, and confident design takeaways follow directly from the metric. Wensing's register wins when they pull apart.
 - **Design rationale:** Chi et al., "Universal Manipulation Interface" (RSS 2024): requirement, choice, consequence.
 - **Abstract delivery:** Vaswani et al., "Attention Is All You Need" (NeurIPS 2017).
 - **Equations in methods:** PLATO (arXiv 2602.05156): one intuitive lead-in sentence before an equation and one plain sentence of its meaning after it.
