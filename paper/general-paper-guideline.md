@@ -114,6 +114,7 @@ The order a paper's content is planned in; the same outline works for project pl
 - **Symmetry.** Equal panel widths, aligned slots, consistent arrow lengths, and uniform label positions.
 - **Symbols match the text.** Never label a measured quantity with the symbol of a theoretical bound.
 - **Physical meaning first.** No decorative trend lines; show only the statistics that support the claim.
+- **Captions and text do not overlap.** The caption says what the figure shows: panels, encodings, conditions, and how to read them. The text says what it means: the claim and the numbers it needs. A sentence that would fit in both belongs in one of them, never in both; when a caption repeats the text's reading or the text re-describes the panels, cut one.
 - **Tables stay clean.** Title-only caption; self-explanatory row and column labels; interpretation belongs in the citing text.
 
 ## 6. Scientific honesty, revision, and review
