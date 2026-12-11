@@ -17,6 +17,23 @@ Names only:
 
 The expensive pstack skills (poteto-mode, swarm, arena, the blinded ablation of no-prose) run only when the user asks.
 
+## Expensive experiments
+
+Before any run that takes more than about 30 minutes, or many conditions at once (a sweep, a batch, a training
+campaign), even when the user asks for it:
+
+1. **Judge its value first.** State which claim or contribution it supports, what each possible outcome would change
+   in the paper or the next decision, and whether the outcome is already fixed by construction. Report this before
+   writing code; if it does not move the novelty or a decision, say so instead of running it.
+2. **Run a sparse sweep first.** The fewest conditions that can show the effect: the extremes and one middle point,
+   one load, the morphologies or methods that matter, the control only where needed. It must already produce the
+   quantity the claim uses.
+3. **Report the sparse result, then decide** whether a dense sweep is needed and which part of it. Densify only where
+   the sparse result leaves the conclusion open.
+
+Use the cheapest model that answers the question, and keep long batches light on the machine (at most 4 workers,
+`nice`).
+
 ## Paper writing
 
 Before writing or reviewing a manuscript, or anything that feeds one (its figures, data, captions, outlines,
