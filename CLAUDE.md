@@ -34,6 +34,15 @@ campaign), even when the user asks for it:
 Use the cheapest model that answers the question, and keep long batches light on the machine (at most 4 workers,
 `nice`).
 
+## Research reporting
+
+Every study, experiment report and progress summary ends in a result the paper's field grasps directly: for a robot
+paper, what the robot does differently and what its designer should do differently, stated in the field's terms.
+Mechanism-level quantities (contact depth, solver rows, model agreement) explain that result; they are not the
+result. State the practical question first, then the evidence, the mechanism only as far as needed, and the takeaway
+with its limits. Conditional guidance and negative results count; do not manufacture a recommendation the evidence
+does not support. Each project's README or north-star says what its field-facing questions are.
+
 ## Paper writing
 
 Before writing or reviewing a manuscript, or anything that feeds one (its figures, data, captions, outlines,
