@@ -43,6 +43,15 @@ result. State the practical question first, then the evidence, the mechanism onl
 with its limits. Conditional guidance and negative results count; do not manufacture a recommendation the evidence
 does not support. Each project's README or north-star says what its field-facing questions are.
 
+Two tiers of reports, kept apart:
+
+- **Experimental records** (e.g. `report/*/experimental/`): raw data first, with every detail that lets someone rerun
+  or reanalyse the experiment (setup, parameters, versions, conditions, denominators, failures, data paths, scripts).
+  Tables from the data; no interpretation or conclusions beyond what a reader needs to read the table.
+- **Study reports** (e.g. `report/*/studyN/`): answer "what in this will interest the paper's readers, and what is
+  new?" Lead with the reader-facing finding and its novelty, cite the experimental records for the evidence, and
+  state the limits. Do not copy raw tables into a study report; point to them.
+
 ## Paper writing
 
 Before writing or reviewing a manuscript, or anything that feeds one (its figures, data, captions, outlines,
