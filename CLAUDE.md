@@ -49,8 +49,8 @@ Two tiers of reports, kept apart:
   or reanalyse the experiment (setup, parameters, versions, conditions, denominators, failures, data paths, scripts).
   Tables from the data; no interpretation or conclusions beyond what a reader needs to read the table.
 - **Study reports** (e.g. `report/*/studyN/`): answer "what in this will interest the paper's readers, and what is
-  new?" Lead with the reader-facing finding and its novelty, cite the experimental records for the evidence, and
-  state the limits. Do not copy raw tables into a study report; point to them.
+  new?" Lead with the reader-facing finding and its novelty, back it with evidence (raw tables may appear here too,
+  with their source records cited), and state the limits.
 
 ## Paper writing
 
