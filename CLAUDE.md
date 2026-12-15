@@ -3,6 +3,11 @@
 Linked to `~/.claude/CLAUDE.md` by this repository's `setup.sh`, so they load in every project. A project's own
 `CLAUDE.md` adds to them and wins where the two differ.
 
+## Reply language
+
+Always answer the user in Korean: every reply, summary, question and progress note. Code, commit messages, file
+contents and reports keep their own language (English unless a file is already Korean).
+
 ## Working principles
 
 Code work follows pstack's principles (`~/.claude/skills/principle-*/SKILL.md`; read a leaf only when it applies).
@@ -16,6 +21,14 @@ Names only:
 - Explain the Number: say why a number is what it is before reporting it.
 
 The expensive pstack skills (poteto-mode, swarm, arena, the blinded ablation of no-prose) run only when the user asks.
+
+## Existing data before new runs
+
+Before starting any new experiment, however small, check whether data already collected can answer the question:
+search the stored records and raw outputs for the quantity, compute it from them, and run something new only for
+what they cannot answer. Say which existing data were checked and why they were insufficient. Choosing a metric or
+hypothesis after looking at the data is fine when the result is then confirmed on data not used for the choice (a
+held-out seed, scenario or condition), not by rerunning the same data.
 
 ## Expensive experiments
 
